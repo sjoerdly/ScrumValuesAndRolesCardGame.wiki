@@ -3,20 +3,16 @@ Welcome to the ScrumValuesAndRolesCardGame wiki!
 These are the card texts and categories taken from http://gameagile.wikidot.com/scrum-values-roles-card-game, to clone and edit to dutch and/or update with additional insights.
 
 ------
-Here is the list of cards, grouped according the category. Please feel free to improve the description or include new cards.
+Here is the list of cards, grouped according the category. For the V3 work in progress (as of today 23-06-2022) the content is being updated to be more in line with the 2020 Scrum Guide.
 
 
+## Accountabilities (previously roles)
 
-Rules01.jpg
+Card 1 = "Scrum Master. Responsible for making sure a Scrum Team lives by the values and practices of Scrum. They are  often considered a coach for the team and their environment,, helping everyone do the best work they possibly can."
 
+Card 2 = "Product Owner. Responsible for the product value. Establishes a vision of what they wish to achieve, communicating it to the Scrum Team and stakeholders."
 
-## Roles
-
-Card 1 = "Scrum Master. Responsible for making sure a Scrum Team lives by the values and practices of Scrum. He is often considered a coach for the team, helping the team do the best work it possibly can."
-
-Card 2 = "Product Owner. Responsible for the product scope. Establishes a vision of what he wishes to build, transmitting it to the Scrum Team."
-
-Card 3 = "Development Team. Responsible for developing the product. The Scrum framework states that each team member should contributes in whatever way they can to complete the work of each sprint."
+Card 3 = "Developers. Responsible for developing the product. The Scrum framework states that each team member should contribute in whatever way they can to complete the Sprint Goal of each sprint. "
 
 
 
@@ -24,27 +20,27 @@ Card 3 = "Development Team. Responsible for developing the product. The Scrum fr
 
 ### Product Owner
 
-Card 4 = "Work closely with key stakeholders across the organization to communicate, define and prioritize the product backlog."
+Card 4 = "Work closely with key stakeholders across the organization to communicate, define and order the product backlog."
 
 Card 5 = "Decision maker regarding what features the product will have."
 
-Card 6 = "Prioritizes the product backlog during the sprint planning meeting."
+Card 6 = "Orders the product backlog based on value, effort and other criteria."
 
 ### Scrum Master
 
 Card 7 = "Does anything possible to help the team perform at their highest level."
 
-Card 8 = "Removes all impediments to progress, facilitates meetings and helps resolve conflicts."
+Card 8 = "Removes all impediments to progress, ensures effective  meetings and helps resolve conflicts."
 
-Card 9 = "Shelters the team from outside distractions, allowing team members to focus maniacally during the sprint on the goal they have selected."
+Card 9 = "Helps the team to deal with outside distractions, so the team learns to balance focus on the goal they have set with stakeholder management and refinement activities."
 
-### Scrum Team
+### Developers
 
-Card 10 = "Decides which tools and techniques to use, and which persons will work on which tasks."
+Card 10 = "Responsible for quality and maintainability of chosen solutions, as well as technical side of refinement."
 
-Card 11 = "Have total authority over how the work gets done."
+Card 11 = "Have total authority how to turn a Product Backlog Item into a usable increment. This includes which tools and techniques to use, who works on which tasks and how to organize their work."
 
-Card 12 = "Implement the findings that result from Retrospective meetings."
+Card 12 = "Implement the improvements that result from Sprint Retrospective."
 
 
 
